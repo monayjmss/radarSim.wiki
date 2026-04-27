@@ -5,6 +5,9 @@ Research other radar simulation projects on githhub. Many of them built 2D radar
 
 <img width="793" height="650" alt="Online radar simulator" src="https://github.com/user-attachments/assets/c0b2a311-a95b-430a-a9f3-abad468cdf4a" />
 
+<img width="958" height="459" alt="image" src="https://github.com/user-attachments/assets/309e8a87-32e6-439f-87a0-2a929f55dfaf" />
+
+
 
 I am not super knowledgable about JS and WebGL so I first did a “Hello Triangle” program to become privy to how to set up the shaders, buffers, and arrays needed to draw objects. 
 
