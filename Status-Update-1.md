@@ -16,6 +16,6 @@ I am not super knowledgable about JS and WebGL so I first did a “Hello Triangl
 
 I then tried to do some research on how radars work, how exactly to upload a trajectory profile and have a 3d object reflect that profile. A lot of the information I found seemed too advanced to build and completely understand in the 3 week time frame. 
 
-I opted to build a super simple simulation, focusing on rendering objects, objects detections, collision detection, and turning into more a “game” than an advanced radar system. 
+I opted to build a super simple simulation, focusing on rendering objects, objects detections, collision detection, loading texture and turning into more a “game” than an advanced radar system. 
 
 More details to come…
